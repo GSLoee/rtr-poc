@@ -1,0 +1,343 @@
+{
+  "business_application_header": {
+    "to": {
+      "organisation_identification": {
+        "identification": {
+          "organisation_identification": {
+            "other": {
+              "identification": "TDOMCATTTOR"
+            }
+          }
+        }
+      }
+    },
+    "from": {
+      "organisation_identification": {
+        "identification": {
+          "organisation_identification": {
+            "other": {
+              "identification": "ROYCCAT2"
+            }
+          }
+        }
+      }
+    },
+    "related": {
+      "to": {
+        "organisation_identification": {
+          "identification": {
+            "organisation_identification": {
+              "other": {
+                "identification": "TDOMCATTTOR"
+              }
+            }
+          }
+        }
+      },
+      "from": {
+        "organisation_identification": {
+          "identification": {
+            "organisation_identification": {
+              "other": {
+                "identification": "ROYCCAT2"
+              }
+            }
+          }
+        }
+      },
+      "signature": "SIG-ROYCCAT2-20260128-0009",
+      "creation_date": "2026-01-28T21:25:00.000Z",
+      "copy_duplicate": "COPY",
+      "possible_duplicate": false,
+      "business_message_identifier": "BMI-20260128-ROYCCAT2-0009",
+      "message_definition_identifier": "pacs.008.003.01"
+    },
+    "signature": "SIG-BAH-20260128-0009",
+    "creation_date": "2026-01-28T21:25:00.000Z",
+    "copy_duplicate": "COPY",
+    "possible_duplicate": false,
+    "business_message_identifier": "BMI-20260128-ROYCCAT2-0009",
+    "message_definition_identifier": "pacs.008.003.01"
+  },
+  "fi_to_fi_customer_credit_transfer": {
+    "group_header": {
+      "creation_date_time": "2026-01-28T21:25:00.000Z",
+      "message_identification": "RTR-SAMPLE-ROYCCAT2-20260128-0009",
+      "number_of_transactions": "1",
+      "settlement_information": {
+        "clearing_system": {
+          "code": "RTR"
+        },
+        "settlement_method": "CLRG"
+      }
+    },
+    "credit_transfer_transaction_information": {
+      "debtor": {
+        "name": "SHOPIFY INC.",
+        "identification": {
+          "organisation_identification": {
+            "lei": "549300HGQ43STJLLP808",
+            "other": [
+              {
+                "issuer": "CRA",
+                "scheme_name": {
+                  "code": "TXID"
+                },
+                "identification": "CA-BN-999999999RT0001"
+              }
+            ],
+            "any_bic": "SHOFCAW2XXX"
+          }
+        },
+        "postal_address": {
+          "room": "First Floor",
+          "floor": "1",
+          "country": "CA",
+          "post_box": "N/A",
+          "post_code": "K2P 2L8",
+          "town_name": "Ottawa",
+          "department": "Treasury",
+          "street_name": "O'Connor Street",
+          "address_line": [
+            "151 O'Connor Street"
+          ],
+          "building_name": "Shopify",
+          "district_name": "Ontario",
+          "sub_department": "Payments",
+          "building_number": "151",
+          "town_location_name": "Ottawa",
+          "country_sub_division": "ON"
+        },
+        "contact_details": {
+          "email_address": "treasury-ops@example.ca",
+          "mobile_number": "+1-613-555-0149"
+        },
+        "country_of_residence": "CA"
+      },
+      "purpose": {
+        "code": "SUPP"
+      },
+      "creditor": {
+        "name": "CANADIAN TIRE CORPORATION, LIMITED",
+        "identification": {
+          "organisation_identification": {
+            "lei": "549300RLHDA7VQYMUB14",
+            "other": [
+              {
+                "issuer": "CRA",
+                "scheme_name": {
+                  "code": "TXID"
+                },
+                "identification": "CA-BN-999999999RT0002"
+              }
+            ],
+            "any_bic": "CTCLCAW2XXX"
+          }
+        },
+        "postal_address": {
+          "room": "1800",
+          "floor": "18",
+          "country": "CA",
+          "post_box": "N/A",
+          "post_code": "M4S 2B9",
+          "town_name": "Toronto",
+          "department": "Accounts Receivable",
+          "street_name": "Yonge Street",
+          "address_line": [
+            "2180 Yonge Street"
+          ],
+          "building_name": "Canadian Tire HQ",
+          "district_name": "Ontario",
+          "sub_department": "Retail Finance",
+          "building_number": "2180",
+          "town_location_name": "Toronto",
+          "country_sub_division": "ON"
+        },
+        "contact_details": {
+          "email_address": "ar-team@example.ca",
+          "mobile_number": "+1-416-555-0162"
+        },
+        "country_of_residence": "CA"
+      },
+      "debtor_agent": {
+        "financial_institution_identification": {
+          "lei": "ES7IP3U3RHIGC71XBU11",
+          "name": "Royal Bank of Canada",
+          "bicfi": "ROYCCAT2",
+          "postal_address": {
+            "room": "South Tower",
+            "floor": "9",
+            "country": "CA",
+            "post_box": "N/A",
+            "post_code": "M5J 2J5",
+            "town_name": "Toronto",
+            "department": "Payments Operations",
+            "street_name": "Bay Street",
+            "address_line": [
+              "Royal Bank Plaza, 200 Bay Street"
+            ],
+            "building_name": "Royal Bank Plaza",
+            "district_name": "Ontario",
+            "sub_department": "RTR Ops",
+            "building_number": "200",
+            "town_location_name": "Toronto",
+            "country_sub_division": "ON"
+          },
+          "clearing_system_member_identification": {
+            "member_identification": "003",
+            "clearing_system_identification": {
+              "code": "CA-CPA"
+            }
+          }
+        }
+      },
+      "charge_bearer": "SLEV",
+      "creditor_agent": {
+        "financial_institution_identification": {
+          "name": "THE TORONTO-DOMINION BANK",
+          "bicfi": "TDOMCATTTOR",
+          "postal_address": {
+            "room": "N/A",
+            "floor": "N/A",
+            "country": "CA",
+            "post_box": "N/A",
+            "post_code": "M5K 1A2",
+            "town_name": "Toronto",
+            "department": "Payments",
+            "street_name": "Wellington Street West",
+            "address_line": [
+              "66 Wellington St W"
+            ],
+            "building_name": "TD Tower",
+            "district_name": "Ontario",
+            "sub_department": "RTR Processing",
+            "building_number": "66",
+            "town_location_name": "Toronto",
+            "country_sub_division": "ON"
+          },
+          "clearing_system_member_identification": {
+            "member_identification": "004",
+            "clearing_system_identification": {
+              "code": "CA-CPA"
+            }
+          }
+        }
+      },
+      "debtor_account": {
+        "proxy": {
+          "type": {
+            "code": "EMAL"
+          },
+          "identification": "payables@example.ca"
+        },
+        "identification": {
+          "other": {
+            "identification": "00030098765"
+          }
+        }
+      },
+      "creditor_account": {
+        "proxy": {
+          "type": {
+            "code": "PHON"
+          },
+          "identification": "+1-416-555-0191"
+        },
+        "identification": {
+          "other": {
+            "issuer": "CA-CPA",
+            "scheme_name": {
+              "code": "BBAN"
+            },
+            "identification": "00040024680"
+          }
+        }
+      },
+      "instructed_agent": {
+        "financial_institution_identification": {
+          "clearing_system_member_identification": {
+            "member_identification": "004"
+          }
+        }
+      },
+      "instructing_agent": {
+        "financial_institution_identification": {
+          "clearing_system_member_identification": {
+            "member_identification": "003"
+          }
+        }
+      },
+      "instructed_amount": {
+        "amount": 95.75,
+        "currency": "CAD"
+      },
+      "interbank_settlement_date": "2026-01-28",
+      "interbank_settlement_amount": {
+        "amount": 95.75,
+        "currency": "CAD"
+      },
+      "payment_identification": {
+        "uetr": "6f1c8e1a-2d4d-4a3f-9c1e-1e8d0f58c7b2",
+        "end_to_end_identification": "E2E-20260128-0009",
+        "instruction_identification": "INST-20260128-0009",
+        "transaction_identification": "TXID-20260128-0009"
+      },
+      "payment_type_information": {
+        "service_level": [
+          {
+            "code": "RTR"
+          }
+        ],
+        "category_purpose": {
+          "code": "RTR"
+        },
+        "local_instrument": {
+          "proprietary": "CS-DEMO-0009"
+        }
+      },
+      "remittance_information": {
+        "structured": [
+          {
+            "creditor_reference_information": {
+              "type": {
+                "issuer": "ISO",
+                "code_or_proprietary": {
+                  "code": "SCOR"
+                }
+              },
+              "reference": "INV-2026-00004567"
+            },
+            "additional_remittance_information": [
+              "Payment for invoice INV-2026-00004567"
+            ]
+          }
+        ],
+        "unstructured": []
+      },
+      "regulatory_reporting": [
+        {
+          "details": [
+            {
+              "code": "REGU",
+              "date": "2026-01-28",
+              "type": "RTRR",
+              "amount": {
+                "amount": 95.75,
+                "currency": "CAD"
+              },
+              "country": "CA",
+              "information": [
+                "Illustrative regulatory reporting details only."
+              ]
+            }
+          ],
+          "authority": {
+            "name": "FINTRAC",
+            "country": "CA"
+          },
+          "debit_credit_reporting_indicator": "CRED"
+        }
+      ]
+    }
+  }
+}

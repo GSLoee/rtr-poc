@@ -1,0 +1,6 @@
+[
+  { "id": "R4", "description": "Total sum must equal sum of transactions", "type": "FATAL" },
+  { "id": "R8", "description": "Number of transactions must match NbOfTxs", "type": "FATAL" },
+  { "id": "D", "description": "Settlement currency must be CAD", "type": "FATAL" },
+  { "id": "C", "description": "Debtor and Creditor accounts mandatory", "type": "FATAL" }
+]

@@ -1,0 +1,20 @@
+# Ignore Maven/Gradle build output
+/target/
+/build/
+
+# Ignore IDE files
+/.idea/
+*.iml
+*.ipr
+*.iws
+/.vscode/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+
+# Ignore sensitive files
+*.env
